@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        /* Menggunakan Internal CSS untuk layout utama agar lebih rapi */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        section {
+            padding: 2rem;
+            max-width: 800px;
+            margin: auto;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .footer {
+            text-align: center;
+            padding: 1rem;
+            background: #2c3e50;
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header dengan Inline Style -->
+    <header>
+        <h1 style="margin: 0; font-size: 2.5rem;">Halo, Saya [Nama Anda]</h1>
+        <p style="font-style: italic; opacity: 0.8;">Web Developer & Designer</p>
+    </header>
+
+    <section>
+        <!-- Tentang Saya -->
+        <div class="card">
+            <h2 style="color: #2980b9; border-bottom: 2px solid #2980b9; display: inline-block;">Tentang Saya</h2>
+            <p>Saya adalah seorang pengembang web yang antusias menciptakan solusi digital yang kreatif dan fungsional. Saya senang belajar teknologi baru dan mengoptimalkan pengalaman pengguna.</p>
+        </div>
+
+        <!-- Keahlian -->
+        <div class="card">
+            <h2 style="color: #2980b9;">Keahlian</h2>
+            <ul style="list-style-type: square;">
+                <li>HTML & CSS (Responsive Design)</li>
+                <li>JavaScript (React/Vue)</li>
+                <li>UI/UX Design (Figma)</li>
+                <li>Backend (Node.js/PHP)</li>
+            </ul>
+        </div>
+
+        <!-- Proyek -->
+        <div class="card">
+            <h2 style="color: #2980b9;">Proyek Terbaru</h2>
+            <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <div style="flex: 1; border: 1px solid #ddd; padding: 10px; border-radius: 5px;">
+                    <strong style="display: block;">E-Commerce Web</strong>
+                    <small>Membangun toko online responsif.</small>
+                </div>
+                <div style="flex: 1; border: 1px solid #ddd; padding: 10px; border-radius: 5px;">
+                    <strong style="display: block;">Task Manager App</strong>
+                    <small>Aplikasi manajemen tugas harian.</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kontak -->
+        <div class="card" style="text-align: center; background-color: #e8f4fd;">
+            <h2 style="margin-top: 0;">Mari Terhubung!</h2>
+            <p>Email: <a href="mailto:emailanda@example.com" style="color: #2980b9; text-decoration: none; font-weight: bold;">emailanda@example.com</a></p>
+            <button onclick="alert('Terima kasih telah menghubungi!')" style="background: #2980b9; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">
+                Hubungi Saya
+            </button>
+        </div>
+    </section>
+
+    <div class="footer">
+        <p>&copy; 2024 [Nama Anda]. Dibuat dengan semangat.</p>
+    </div>
+
+</body>
+</html>
